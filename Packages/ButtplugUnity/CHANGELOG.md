@@ -1,8 +1,8 @@
-# 5.0.1 (2026-12-13)
+# 5.0.2 (2026-12-13)
 
 ## Breaking Changes
 
-- Updated to Buttplug C# v5.0.1 (Buttplug v4 protocol).
+- Updated to Buttplug C# v5.0.2 (Buttplug v4 protocol).
   - Device control APIs moved to feature-based `OutputCmd`/`InputCmd`/`StopCmd` and composable
     command builders (e.g. `device.RunOutputAsync(DeviceOutput.Vibrate.Percent(intensity))`).
   - Requires a Buttplug v4 protocol server (Intiface Central / Intiface Engine v4+).
@@ -16,7 +16,8 @@
 ## Bugfixes
 
 - Fixed Unity warnings caused by empty assembly definition files (#21).
-- Includes all Buttplug C# v5.0.1 bugfixes (cancellation handling, websocket receive loop,
+- Includes all Buttplug C# v5.0.1/v5.0.2 bugfixes (Newtonsoft.Json 13.0.2 ABI compatibility with
+  Unity, server disconnect exception fix, cancellation handling, websocket receive loop,
   single `ServerDisconnect` event, negative rotate percentages, v4 `StopCmd` helpers).
 
 # 4.0.0 (2024-09-05)
