@@ -7,6 +7,7 @@
 using System;
 using System.Collections.Generic;
 using Buttplug.Client;
+using Buttplug.Core.Messages;
 using UnityEngine;
 
 public class StartServerProcessAndScan : MonoBehaviour
@@ -63,7 +64,10 @@ public class StartServerProcessAndScan : MonoBehaviour
     {
         foreach (ButtplugClientDevice device in Devices)
         {
-            device.VibrateAsync(intensity);
+            if (device.HasOutput(OutputType.Vibrate))
+            {
+                device.RunOutputAsync(DeviceOutput.Vibrate.Percent(intensity));
+            }
         }
     }
 
