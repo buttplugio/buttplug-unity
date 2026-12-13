@@ -1,24 +1,29 @@
-# 5.0.2 (2026-12-13)
+# 5.1.0 (2026-12-13)
 
 ## Breaking Changes
 
-- Updated to Buttplug C# v5.0.2 (Buttplug v4 protocol).
+- Updated to Buttplug C# v5.1.0 (Buttplug v4 protocol).
   - Device control APIs moved to feature-based `OutputCmd`/`InputCmd`/`StopCmd` and composable
     command builders (e.g. `device.RunOutputAsync(DeviceOutput.Vibrate.Percent(intensity))`).
   - Requires a Buttplug v4 protocol server (Intiface Central / Intiface Engine v4+).
+  - Removed obsolete v3 `StopDeviceCmd`/`StopAllDevices` message classes.
 - Removed empty `Runtime/ButtplugUnity.asmdef` and `Editor/Editor.asmdef` assembly definitions.
 
 ## Features
 
 - Declared `com.unity.nuget.newtonsoft-json` as a UPM package dependency in `package.json`.
 - Updated example script (`StartServerProcessAndScan.cs`) for the Buttplug v5 API.
+- Includes Buttplug C# v5.1.0 features: v4 `Disconnect` protocol message, feature-level
+  `StopAsync()` and `inputs`/`outputs` stop overloads, `OutputTypes`/`InputTypes` snapshots,
+  and removal of unused `Microsoft.CSharp` dependency.
 
 ## Bugfixes
 
 - Fixed Unity warnings caused by empty assembly definition files (#21).
-- Includes all Buttplug C# v5.0.1/v5.0.2 bugfixes (Newtonsoft.Json 13.0.2 ABI compatibility with
-  Unity, server disconnect exception fix, cancellation handling, websocket receive loop,
-  single `ServerDisconnect` event, negative rotate percentages, v4 `StopCmd` helpers).
+- Includes all Buttplug C# v5.0.1–v5.1.0 bugfixes: `Newtonsoft.Json` 13.0.2 ABI compatibility
+  with Unity's `com.unity.nuget.newtonsoft-json`, WebSocket >2 KB frame reassembly and Unity
+  main-thread disconnect/dispose deadlock fixes, connection session ownership consolidation,
+  cancellation handling, `InputType.RSSI` `"Rssi"` serialization, and negative rotate rounding.
 
 # 4.0.0 (2024-09-05)
 
