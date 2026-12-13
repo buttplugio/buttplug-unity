@@ -1,3 +1,24 @@
+# 5.0.1 (2026-12-13)
+
+## Breaking Changes
+
+- Updated to Buttplug C# v5.0.1 (Buttplug v4 protocol).
+  - Device control APIs moved to feature-based `OutputCmd`/`InputCmd`/`StopCmd` and composable
+    command builders (e.g. `device.RunOutputAsync(DeviceOutput.Vibrate.Percent(intensity))`).
+  - Requires a Buttplug v4 protocol server (Intiface Central / Intiface Engine v4+).
+- Removed empty `Runtime/ButtplugUnity.asmdef` and `Editor/Editor.asmdef` assembly definitions.
+
+## Features
+
+- Declared `com.unity.nuget.newtonsoft-json` as a UPM package dependency in `package.json`.
+- Updated example script (`StartServerProcessAndScan.cs`) for the Buttplug v5 API.
+
+## Bugfixes
+
+- Fixed Unity warnings caused by empty assembly definition files (#21).
+- Includes all Buttplug C# v5.0.1 bugfixes (cancellation handling, websocket receive loop,
+  single `ServerDisconnect` event, negative rotate percentages, v4 `StopCmd` helpers).
+
 # 4.0.0 (2024-09-05)
 
 ## Breaking Changes

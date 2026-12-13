@@ -5,8 +5,11 @@
     "email" : "kyle@nonpolynomial.com",
     "url" : "https://buttplug.io/"
   },
-  "version": "4.0.0",
+  "version": "5.0.1",
   "displayName": "Buttplug Unity",
   "description": "Buttplug Sex Toy Control Library support for Unity. For more info, see https://buttplug.io.",
-  "unity": "2019.4"
+  "unity": "2019.4",
+  "dependencies": {
+    "com.unity.nuget.newtonsoft-json": "3.2.1"
+  }
 }

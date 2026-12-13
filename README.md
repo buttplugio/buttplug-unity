@@ -26,16 +26,7 @@ installed, then this is the fastest way to add the package to your project:
 - Open your Unity project folder in a terminal like CMD or PowerShell
 - Run `openupm add com.nonpolynomial.buttplug-unity`
 
-### Option #2: Use OpenUPM's Installer Package
-
-You can download and import the ButtplugUnity installer package which sets up the package reference and then removes itself.
-
-- Download the [Latest Buttplug Unity Installer Package](https://package-installer.glitch.me/v1/installer/OpenUPM/com.nonpolynomial.buttplug-unity?registry=https%3A%2F%2Fpackage.openupm.com)
-- In Unity, use `Assets > Import Package > Custom Package...`
-- Open the downloaded package.
-- Click `Import`
-
-### Option #3: Edit Package Manager
+### Option #2: Edit Package Manager
 
 You can also manually perform the setup steps in Unity 2019+.
 
@@ -55,7 +46,7 @@ Add the Buttplug Unity package in the Package Manager:
 - Select the `ButtplugUnity` package
 - Click `Install`
 
-### Options #4: Clone This Project
+### Option #3: Clone This Project
 
 This is a fully functional Unity project that you can clone as your own. This will mean you have the Buttplug Unity package files locally,
 so you'll need to manually update the package or pull latest from this project as updates are made.
